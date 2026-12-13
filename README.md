@@ -40,6 +40,14 @@ Também desenvolvo projetos próprios em engenharia de dados e IA aplicada, com 
 
 **Cloud:** experiência profissional com Azure Databricks e prática com AWS em projetos pessoais.
 
+## Troféus e atividade
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Mathwesm&amp;theme=darkhub&amp;row=1&amp;column=4&amp;margin-w=10" alt="Cartão comunitário de troféus do GitHub" /></a>
+</p>
+
+_Cartão externo baseado em atividade pública; não representa uma conquista oficial do GitHub._
+
 ---
 
 <p align="center">
